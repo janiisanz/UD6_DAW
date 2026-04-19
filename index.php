@@ -31,5 +31,14 @@ class Libro {
     public function obtenerInfo() {
         return "Libro: " . $this->titulo . " escrito por " . $this->autor;
     }
+
+    /**
+    * Simula el préstamo del libro.
+    * * @param string $usuario Nombre del lector.
+    * @return string Mensaje de confirmación.
+    */
+    public function prestar($usuario) {
+        return "El libro " . $this->titulo . " ha sido prestado a " . $usuario;
+    }
 }
 

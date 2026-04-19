@@ -16,6 +16,11 @@ Search.appendIndex(
             "summary": "Obtiene\u0020la\u0020informaci\u00F3n\u0020formateada\u0020del\u0020libro.",
             "url": "classes/Libro.html#method_obtenerInfo"
         },                {
+            "fqsen": "\\Libro\u003A\u003Aprestar\u0028\u0029",
+            "name": "prestar",
+            "summary": "Simula\u0020el\u0020pr\u00E9stamo\u0020del\u0020libro.",
+            "url": "classes/Libro.html#method_prestar"
+        },                {
             "fqsen": "\\Libro\u003A\u003A\u0024titulo",
             "name": "titulo",
             "summary": "",
